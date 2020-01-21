@@ -9,13 +9,13 @@ Além do ambiente, o site possui diversos outros recursos que podem ser consulta
 ## **Conhecendo a interface**
 Aqui vamos conhecer um pouco sobre as principais ferramentas dentro do ambiente do Portugol Studio.
 
-**## Boas-vindas**
+## **Boas-vindas**
 
 Ao iniciar a IDE, o Portugol Studio mostra uma tela de boas vindas com algumas dicas sobre a ferramenta. Se for a sua primeira vez utilizando-a, recomendamos ler todas as dicas para se familiarizar com o ambiente.
 
 Além de conferir as dicas, você pode inclusive trocar o tema da sua ferramenta. Para isso, basta clicar no botão “Trocar Tema”. O tema padrão é o modo escuro.
 
-**## Conhecendo a Interface**
+## **Conhecendo a Interface**
 
 Na parte superior, temos alguns ícones, em ordem:
 
@@ -26,7 +26,7 @@ Na parte superior, temos alguns ícones, em ordem:
 
 Na parte inferior, temos uma barra com informações sobre atalho, tela de dicas e outras informações que podem ser exploradas.
 
-**## Criando um arquivo**
+## **Criando um arquivo**
 
 No canto direito, temos uma seção de Exemplos que pode ser utilizada para ver como é a sintaxe de cada um dos conceitos básicos utilizados na lógica de programação. Você pode se basear nesse exemplos para escrever seu programa. No entanto, vamos primeiramente criar um novo documento clicando no ícone “Novo Arquivo”. 
 
