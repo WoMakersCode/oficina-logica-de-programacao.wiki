@@ -1,4 +1,4 @@
-# **Introdução **
+# Introdução
 
 Neste tutorial vamos mostrar alguns conceitos básicos envolvidos na lógica de programação, bem como atividades práticas e materiais de aprofundamento no assunto.
 
